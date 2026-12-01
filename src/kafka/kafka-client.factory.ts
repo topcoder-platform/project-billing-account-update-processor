@@ -1,4 +1,4 @@
-import { mskIamOptions } from './msk-iam.js';
+import { mskIamOptions } from './msk-iam.js'
 import { Injectable } from '@nestjs/common'
 import { Consumer } from '@platformatic/kafka'
 
