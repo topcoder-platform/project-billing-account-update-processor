@@ -4,7 +4,7 @@
   "accountId": "811668436784",
   "region": "us-east-1",
   "deployRoleArn": "arn:aws:iam::811668436784:role/project-billing-account-update-processor-dev-deploy",
-  "taskRoleArn": null,
+  "taskRoleArn": "arn:aws:iam::811668436784:role/project-billing-account-update-processor-dev-msk-task",
   "executionRoleArn": "arn:aws:iam::811668436784:role/ecsTaskExecutionRole",
   "cluster": "Project",
   "service": "project-billing-account-update-processor",
