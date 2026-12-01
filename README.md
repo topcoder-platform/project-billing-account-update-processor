@@ -151,3 +151,7 @@ Node 26.13.1 and the Alpine 3.24 runtime replace the older Debian/Node 22
 container. The full dependency graph uses patched Joi, ESLint, minimatch,
 brace-expansion, fast-uri and qs releases. Docker builds run `npm run check`
 before packaging the non-root runtime, which excludes npm and Yarn.
+
+## Amazon MSK on ECS
+
+ECS injects `/config/common/global-appvar/MSK_IAM_BROKERS` as `MSK_IAM_BROKERS`. Set this SecureString to the comma-separated private IAM bootstrap addresses returned by MSK for the task region. The client verifies the broker certificate and signs each SASL/OAUTHBEARER handshake with its ECS task role. Provision its topic and consumer-group permissions before deployment. Local Kafka development can continue to use the existing broker settings.

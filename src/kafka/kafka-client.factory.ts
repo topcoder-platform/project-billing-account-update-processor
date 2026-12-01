@@ -1,3 +1,4 @@
+import { mskIamOptions } from './msk-iam.js';
 import { Injectable } from '@nestjs/common'
 import { Consumer } from '@platformatic/kafka'
 
@@ -10,6 +11,7 @@ export class KafkaClientFactory {
       clientId: config.clientId,
       groupId: config.groupId,
       bootstrapBrokers: config.brokers,
+      ...mskIamOptions(config.brokers),
       autocommit: false,
       sessionTimeout: config.sessionTimeout,
       heartbeatInterval: config.heartbeatInterval,
