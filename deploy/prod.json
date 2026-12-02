@@ -6,7 +6,7 @@
   "deployRoleArn": "arn:aws:iam::409275337247:role/project-billing-account-update-processor-prod-deploy",
   "taskRoleArn": "arn:aws:iam::409275337247:role/project-billing-account-update-processor-prod-msk-task",
   "executionRoleArn": "arn:aws:iam::409275337247:role/ecsTaskExecutionRole",
-  "cluster": "tc-billing-account-serverless",
+  "cluster": "Project",
   "service": "project-billing-account-update-processor",
   "taskFamily": "project-billing-account-update-processor",
   "circleciOrgId": "947bef5e-1669-415d-b83c-4fc85155b7df",
