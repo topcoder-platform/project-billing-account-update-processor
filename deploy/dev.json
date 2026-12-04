@@ -15,5 +15,8 @@
   "branch": "develop",
   "images": {
     "project-billing-account-update-processor": "project-billing-account-update-processor"
+  },
+  "imageUsers": {
+    "project-billing-account-update-processor": "node"
   }
 }
